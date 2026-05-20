@@ -1,0 +1,21 @@
+{
+  "required" : [ "bookingRecordNumber", "numberOfGuests" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "bookingRecordNumber" : {
+      "title" : "bookingRecordNumber",
+      "description" : "This is the Booking Record Number the user has provided as input.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "numberOfGuests" : {
+      "title" : "numberOfGuests",
+      "description" : "This variable indicates the number of guests that will be updated in the booking record.",
+      "lightning:type" : "lightning__numberType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

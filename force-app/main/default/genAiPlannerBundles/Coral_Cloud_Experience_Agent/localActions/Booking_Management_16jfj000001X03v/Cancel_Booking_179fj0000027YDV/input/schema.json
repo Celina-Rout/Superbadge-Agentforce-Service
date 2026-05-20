@@ -1,0 +1,14 @@
+{
+  "required" : [ "bookingRecordNumber" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "bookingRecordNumber" : {
+      "title" : "bookingRecordNumber",
+      "description" : "This is the Booking Record Number the user has provided as input.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}
