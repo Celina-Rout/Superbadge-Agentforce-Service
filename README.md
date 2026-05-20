@@ -52,7 +52,7 @@ Before you start, make sure you have:
 
 ```bash
 git clone https://github.com/Celina-Rout/Superbadge-Agentforce-Service.git
-cd <Superbadge-Agentforce-Service>
+cd Superbadge-Agentforce-Service
 ```
 
 ### 2. Authorize your Superbadge Developer Edition org
