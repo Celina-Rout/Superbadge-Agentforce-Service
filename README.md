@@ -83,7 +83,7 @@ sf org open --target-org AgentforceSBOrg
 │   └── main/
 │       └── default/
 │           ├── bots/                  # Agentforce Agent configuration
-│           ├── genAiPlanners/         # Agent planner / topic definitions
+│           ├── genAiPlannersBundles/  # Agent planner / topic definitions
 │           ├── genAiFunctions/        # Custom agent actions
 │           ├── flows/                 # Escalation & routing flows
 │           ├── classes/               # Apex (if any custom actions)
